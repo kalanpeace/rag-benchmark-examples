@@ -16,8 +16,13 @@ The paper is the main write-up. This repo is the short version for engineers: th
 | `examples/02_qdrant_payload_index.py` | Filtered search before/after a keyword payload index | 219 ms → 8.5 ms p95 at 1M, ranking unchanged |
 | `examples/03_turbopuffer_filtered_query.py` | Schema, write, ANN query with a source filter | Filter: nDCG@10 0.616 → 0.659 at 1M; $3.11 total |
 | `examples/04_scan_vs_database.py` | Exact numpy scan latency by corpus size | Scan is fine under ~25K docs |
+| `examples/05_paired_bootstrap.py` | How two setups were compared on the same questions | Reranker vs merged: −0.058, 95% CI [−0.107, −0.008] |
 
-Examples 02 and 04 run locally. 03 writes a tiny namespace to turbopuffer (needs `TURBOPUFFER_API_KEY`, costs fractions of a cent).
+Examples 01, 04 and 05 run locally with no setup (04 needs ~3 GB RAM). 02 needs a local Qdrant. 03 writes a tiny namespace to turbopuffer (needs `TURBOPUFFER_API_KEY`, costs fractions of a cent).
+
+## Decision guide (`skill/rag-decision-guide/SKILL.md`)
+All findings as one decision guide: which search to use at which corpus size, what to skip, cost per 100K questions, and what was not tested.
+It's written as an agent skill, so you can drop it into Claude Code (or any agent) and ask it to design or review a RAG setup with these numbers.
 
 ## Result files (`results/`)
 | File | Run |
@@ -38,4 +43,4 @@ Examples 02 and 04 run locally. 03 writes a tiny namespace to turbopuffer (needs
 - One model, one machine, public datasets. Cloud latency includes network, so local vs cloud speed is not ranked.
 - Freshness (changing data over time) and an "I don't know" gate were not tested.
 
-Kalan Peace · [caeliai.com/research](https://caeliai.com/research)
+Kalan Peace · [Read the paper](https://caeliai.com/research/is-rag-still-worth-it) · [caeliai.com](https://caeliai.com)
