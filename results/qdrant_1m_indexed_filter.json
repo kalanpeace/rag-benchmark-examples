@@ -1,0 +1,798 @@
+{
+  "label": "S4 1M filter with a dataset keyword payload index",
+  "status": "completed",
+  "stage": "S4",
+  "documents": 1000000,
+  "queries": 867,
+  "warm_rows_per_condition": 2601,
+  "seed": 42,
+  "paid_usd": 0,
+  "protocol": {
+    "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/s4_indexed_filter/protocol.json",
+    "bytes": 68897,
+    "sha256": "7066f8bcc0ceddd1e32dbf0de294423b809a880b1147bf700cd44a0a49aae351"
+  },
+  "headline": {
+    "unfiltered": {
+      "original_unindexed_warm_p95_ms": 4.194043,
+      "indexed_warm_p50_ms": 3.730677,
+      "indexed_warm_p95_ms": 4.513971,
+      "indexed_warm_p99_ms": 5.869384,
+      "indexed_ndcg10": 0.6240283837825433,
+      "original_ndcg10": 0.6240283837825433,
+      "indexed_intruder_share": 0.2901960784313725,
+      "indexed_peak_server_rss_bytes": 3885207552,
+      "original_peak_server_rss_bytes": 3825381376
+    },
+    "filtered": {
+      "original_unindexed_warm_p95_ms": 219.059068,
+      "indexed_warm_p50_ms": 6.710008,
+      "indexed_warm_p95_ms": 8.546259,
+      "indexed_warm_p99_ms": 9.687733,
+      "indexed_ndcg10": 0.6446444773798768,
+      "original_ndcg10": 0.6446444773798768,
+      "indexed_intruder_share": 0.0,
+      "indexed_peak_server_rss_bytes": 3883335680,
+      "original_peak_server_rss_bytes": 3816050688
+    }
+  },
+  "index_phase": {
+    "payload_schema_before": {},
+    "payload_schema_after": {
+      "dataset": {
+        "data_type": "keyword",
+        "points": 1000000
+      }
+    },
+    "index_request": {
+      "field_name": "dataset",
+      "field_schema": "keyword"
+    },
+    "index_response": {
+      "result": {
+        "operation_id": 7815,
+        "status": "completed"
+      },
+      "status": "ok",
+      "time": 0.830011502
+    },
+    "index_request_client_ms": 831.3714819960296,
+    "dense_graph_unchanged_by_payload_index": true,
+    "graph_before": {
+      "path": "~/ai/inkling-local/scale1m/work/s4_indexed_filter/attempt-01/workers/index/indexed-graph-before.json",
+      "bytes": 1992,
+      "sha256": "667c25a37c2cf21a326cac64fa4cfb1917ee02943a00a7abb80fed1b113a20d1"
+    },
+    "health": {
+      "status": "green",
+      "optimizer_status": "ok",
+      "indexed_vectors_count": 1000000,
+      "points_count": 1000000,
+      "segments_count": 4,
+      "config": {
+        "params": {
+          "vectors": {
+            "dense": {
+              "size": 768,
+              "distance": "Cosine",
+              "memory": "cached",
+              "datatype": "float32"
+            }
+          },
+          "shard_number": 1,
+          "replication_factor": 1,
+          "write_consistency_factor": 1,
+          "on_disk_payload": true,
+          "payload": {
+            "memory": "cached"
+          }
+        },
+        "hnsw_config": {
+          "m": 16,
+          "ef_construct": 200,
+          "full_scan_threshold": 10,
+          "max_indexing_threads": 0,
+          "on_disk": false,
+          "memory": "cached"
+        },
+        "optimizer_config": {
+          "deleted_threshold": 0.2,
+          "vacuum_min_vector_number": 1000,
+          "default_segment_number": 1,
+          "max_segment_size": 1048576,
+          "memmap_threshold": null,
+          "indexing_threshold": 1,
+          "flush_interval_sec": 5,
+          "max_optimization_threads": 1,
+          "prevent_unoptimized": null
+        },
+        "wal_config": {
+          "wal_capacity_mb": 32,
+          "wal_segments_ahead": 0,
+          "wal_retain_closed": 1
+        },
+        "quantization_config": null
+      },
+      "payload_schema": {
+        "dataset": {
+          "data_type": "keyword",
+          "points": 1000000
+        }
+      },
+      "update_queue": {
+        "length": 0
+      },
+      "created_at": "2026-11-24T20:04:21.444Z"
+    },
+    "memory": {
+      "client_peak_rss_bytes": 100745216,
+      "server_peak_rss_bytes": 3922792448,
+      "process_swap_before_bytes": {
+        "client": 0,
+        "server": 0
+      },
+      "process_swap_after_bytes": {
+        "client": 0,
+        "server": 0
+      }
+    },
+    "phase_evidence": {
+      "path": "~/ai/inkling-local/scale1m/work/s4_indexed_filter/attempt-01/workers/index/phase.json",
+      "bytes": 1894,
+      "sha256": "eddf5f05104e634eb9382ad64405131cfd79b8c62b26d1e19c9660b91d8c85c1"
+    },
+    "whole_worker_wall_ms_including_shutdown": 26073.574504931457
+  },
+  "conditions": {
+    "unfiltered": {
+      "warm_queries": 2601,
+      "queries": 867,
+      "warm_p95_ms": 4.513971,
+      "ndcg10": 0.6240283837825433,
+      "recall10": 0.6450885455442579,
+      "intruder_share": 0.2901960784313725,
+      "short_top10_rows": 0,
+      "empty_top10_rows": 0,
+      "status": "completed",
+      "error": null,
+      "warmup_queries": 10,
+      "raw": {
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/s4_indexed_filter/raw/S4-unfiltered.jsonl",
+        "bytes": 1627467,
+        "sha256": "9f35b06029a02459504813ee222893bd3405465b93d37da78eb3385422ea035e"
+      },
+      "datasets": {
+        "bright-stackoverflow": {
+          "warm_queries": 351,
+          "queries": 117,
+          "warm_p95_ms": 4.6102205000000005,
+          "ndcg10": 0.09853984824781697,
+          "recall10": 0.15654397833885011,
+          "intruder_share": 0.2341880341880342,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "trec-covid": {
+          "warm_queries": 150,
+          "queries": 50,
+          "warm_p95_ms": 4.462947449999998,
+          "ndcg10": 0.7953352105845847,
+          "recall10": 0.021260565662617602,
+          "intruder_share": 0.0,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "scifact": {
+          "warm_queries": 900,
+          "queries": 300,
+          "warm_p95_ms": 4.436897899999998,
+          "ndcg10": 0.7709039412722833,
+          "recall10": 0.8636666666666666,
+          "intruder_share": 0.5553333333333333,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "cqadupstack": {
+          "warm_queries": 600,
+          "queries": 200,
+          "warm_p95_ms": 4.470929599999997,
+          "ndcg10": 0.3738505625268833,
+          "recall10": 0.46406547619047617,
+          "intruder_share": 0.1715,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "codesearchnet": {
+          "warm_queries": 600,
+          "queries": 200,
+          "warm_p95_ms": 4.5455372999999994,
+          "ndcg10": 0.9184769553908978,
+          "recall10": 0.94,
+          "intruder_share": 0.1165,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        }
+      },
+      "phase": {
+        "memory": {
+          "client_peak_rss_bytes": 244166656,
+          "server_peak_rss_bytes": 3885207552,
+          "process_swap_before_bytes": {
+            "client": 0,
+            "server": 0
+          },
+          "process_swap_after_bytes": {
+            "client": 0,
+            "server": 0
+          }
+        },
+        "host_before": {
+          "utc": "2026-11-29T23:15:08.681843+00:00",
+          "loadavg": [
+            0.8525390625,
+            0.8271484375,
+            0.9853515625
+          ],
+          "memory_bytes": {
+            "MemTotal": 33374674944,
+            "MemAvailable": 22192697344,
+            "SwapTotal": 33374072832,
+            "SwapFree": 26660855808
+          },
+          "swap_pages_since_boot": {
+            "pswpin": 26141324,
+            "pswpout": 37139630
+          },
+          "cpu0": {
+            "scaling_driver": "intel_pstate",
+            "scaling_governor": "powersave",
+            "scaling_cur_freq": "1173486",
+            "energy_performance_preference": "performance"
+          }
+        },
+        "host_after": {
+          "utc": "2026-11-29T23:15:32.797030+00:00",
+          "loadavg": [
+            0.99072265625,
+            0.8583984375,
+            0.9921875
+          ],
+          "memory_bytes": {
+            "MemTotal": 33374674944,
+            "MemAvailable": 22385823744,
+            "SwapTotal": 33374072832,
+            "SwapFree": 26427088896
+          },
+          "swap_pages_since_boot": {
+            "pswpin": 26142035,
+            "pswpout": 37193354
+          },
+          "cpu0": {
+            "scaling_driver": "intel_pstate",
+            "scaling_governor": "powersave",
+            "scaling_cur_freq": "4300000",
+            "energy_performance_preference": "performance"
+          }
+        },
+        "whole_worker_wall_ms_including_shutdown": 24114.932199940085,
+        "phase_evidence": {
+          "path": "~/ai/inkling-local/scale1m/work/s4_indexed_filter/attempt-01/workers/filter-unfiltered/phase.json",
+          "bytes": 1931,
+          "sha256": "b6e9e77208e78c169f99fbb631d086bfc4f43bb5929e04bfb021021476092a37"
+        },
+        "reopen_ms": 13199.48269193992,
+        "health": {
+          "status": "green",
+          "optimizer_status": "ok",
+          "indexed_vectors_count": 1000000,
+          "points_count": 1000000,
+          "segments_count": 4,
+          "config": {
+            "params": {
+              "vectors": {
+                "dense": {
+                  "size": 768,
+                  "distance": "Cosine",
+                  "memory": "cached",
+                  "datatype": "float32"
+                }
+              },
+              "shard_number": 1,
+              "replication_factor": 1,
+              "write_consistency_factor": 1,
+              "on_disk_payload": true,
+              "payload": {
+                "memory": "cached"
+              }
+            },
+            "hnsw_config": {
+              "m": 16,
+              "ef_construct": 200,
+              "full_scan_threshold": 10,
+              "max_indexing_threads": 0,
+              "on_disk": false,
+              "memory": "cached"
+            },
+            "optimizer_config": {
+              "deleted_threshold": 0.2,
+              "vacuum_min_vector_number": 1000,
+              "default_segment_number": 1,
+              "max_segment_size": 1048576,
+              "memmap_threshold": null,
+              "indexing_threshold": 1,
+              "flush_interval_sec": 5,
+              "max_optimization_threads": 1,
+              "prevent_unoptimized": null
+            },
+            "wal_config": {
+              "wal_capacity_mb": 32,
+              "wal_segments_ahead": 0,
+              "wal_retain_closed": 1
+            },
+            "quantization_config": null
+          },
+          "payload_schema": {
+            "dataset": {
+              "data_type": "keyword",
+              "points": 1000000
+            }
+          },
+          "update_queue": {
+            "length": 0
+          },
+          "created_at": "2026-11-24T20:04:21.444Z"
+        },
+        "graph_coverage": {
+          "passed": true,
+          "dense_graphs": 3,
+          "count_by_live_graph": {
+            "data/collections/part4_local/0/segments/1ea82043-0b25-42e5-9356-49601699c6b2": 300864,
+            "data/collections/part4_local/0/segments/2b87865b-0f64-49c9-941c-a79cc09352b8": 349568,
+            "data/collections/part4_local/0/segments/e2918bdd-4080-48cb-aa2e-bbbb7c87a42a": 349568
+          },
+          "persisted_dense_vectors": 1000000
+        },
+        "graph_before": {
+          "path": "~/ai/inkling-local/scale1m/work/s4_indexed_filter/attempt-01/workers/filter-unfiltered/filter-unfiltered-graph-before.json",
+          "bytes": 1992,
+          "sha256": "667c25a37c2cf21a326cac64fa4cfb1917ee02943a00a7abb80fed1b113a20d1"
+        },
+        "graph_live": {
+          "unchanged": true,
+          "diff": {
+            "added": [],
+            "removed": [],
+            "changed": []
+          }
+        },
+        "graph_after_stop": {
+          "unchanged": true,
+          "diff": {
+            "added": [],
+            "removed": [],
+            "changed": []
+          }
+        },
+        "native_memory": {
+          "pid": 8,
+          "status": {
+            "VmRSS_bytes": 3807551488,
+            "RssAnon_bytes": 300593152,
+            "RssFile_bytes": 3506958336
+          },
+          "smaps_rollup": {
+            "Pss_bytes": 3778700288,
+            "Shared_Clean_bytes": 54775808,
+            "Private_Dirty_bytes": 300593152
+          },
+          "native_collection_memory_raw": {
+            "result": {
+              "total": {
+                "disk_bytes": 3470885730,
+                "ram_bytes": 64515076,
+                "cached_bytes": 3424807467,
+                "expected_cache_bytes": 3399705621
+              },
+              "vectors": [
+                {
+                  "name": "dense",
+                  "storage": {
+                    "disk_bytes": 3073173702,
+                    "ram_bytes": 0,
+                    "cached_bytes": 3072125060,
+                    "expected_cache_bytes": 3073173702
+                  },
+                  "index": {
+                    "disk_bytes": 65205319,
+                    "ram_bytes": 0,
+                    "cached_bytes": 65205319,
+                    "expected_cache_bytes": 65205319
+                  }
+                }
+              ],
+              "sparse_vectors": [],
+              "payload": {
+                "disk_bytes": 261326600,
+                "ram_bytes": 0,
+                "cached_bytes": 261109056,
+                "expected_cache_bytes": 261326600
+              },
+              "payload_index": [
+                {
+                  "name": "dataset",
+                  "usage": {
+                    "disk_bytes": 50055085,
+                    "ram_bytes": 28140076,
+                    "cached_bytes": 5243008,
+                    "expected_cache_bytes": 0
+                  }
+                }
+              ],
+              "other": {
+                "id_tracker": {
+                  "disk_bytes": 21125024,
+                  "ram_bytes": 36375000,
+                  "cached_bytes": 21125024,
+                  "expected_cache_bytes": 0
+                }
+              }
+            },
+            "status": "ok",
+            "time": 0.000982115
+          },
+          "interpretation": "OS process accounting and native component estimates have different scopes; native estimates omit some allocator/third-party overhead."
+        }
+      },
+      "warm_p50_ms": 3.730677,
+      "warm_p99_ms": 5.869384,
+      "warm_mean_ms": 3.7642719219530947,
+      "peak_server_rss_bytes": 3885207552,
+      "peak_client_rss_bytes": 244166656,
+      "vs_original_unindexed": {
+        "original_raw": {
+          "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate5_local/raw/S4-unfiltered.jsonl",
+          "bytes": 1627382,
+          "sha256": "7896ffa28a1618339daa5bd537e96c8a4a6f4aeff8210232151cc51e61f90d28"
+        },
+        "original": {
+          "warm_p50_ms": 3.698109,
+          "warm_p95_ms": 4.194043,
+          "warm_p99_ms": 4.51708,
+          "warm_mean_ms": 3.6726696239907732,
+          "ndcg10": 0.6240283837825433,
+          "recall10": 0.6450885455442579,
+          "intruder_share": 0.2901960784313725
+        },
+        "repeat0_mean_top10_overlap_with_original": 0.9996539792387544,
+        "repeat0_identical_ordered_top10": 854,
+        "repeat0_questions": 867
+      }
+    },
+    "filtered": {
+      "warm_queries": 2601,
+      "queries": 867,
+      "warm_p95_ms": 8.546259,
+      "ndcg10": 0.6446444773798768,
+      "recall10": 0.6632745982458815,
+      "intruder_share": 0.0,
+      "short_top10_rows": 0,
+      "empty_top10_rows": 0,
+      "status": "completed",
+      "error": null,
+      "warmup_queries": 10,
+      "raw": {
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/s4_indexed_filter/raw/S4-filtered.jsonl",
+        "bytes": 1586671,
+        "sha256": "c5f2efc8ced9956f8cffdf1ca58ec4fe4f40a456734b46ed3042b573be8775f0"
+      },
+      "datasets": {
+        "bright-stackoverflow": {
+          "warm_queries": 351,
+          "queries": 117,
+          "warm_p95_ms": 6.533124,
+          "ndcg10": 0.11231357005053366,
+          "recall10": 0.166734642375668,
+          "intruder_share": 0.0,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "trec-covid": {
+          "warm_queries": 150,
+          "queries": 50,
+          "warm_p95_ms": 7.649485199999999,
+          "ndcg10": 0.7953352105845847,
+          "recall10": 0.021260565662617602,
+          "intruder_share": 0.0,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "scifact": {
+          "warm_queries": 900,
+          "queries": 300,
+          "warm_p95_ms": 1.8412189499999998,
+          "ndcg10": 0.8099741062007318,
+          "recall10": 0.8887777777777778,
+          "intruder_share": 0.0,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "cqadupstack": {
+          "warm_queries": 600,
+          "queries": 200,
+          "warm_p95_ms": 8.837901599999999,
+          "ndcg10": 0.4009038048562047,
+          "recall10": 0.5042738095238095,
+          "intruder_share": 0.0,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        },
+        "codesearchnet": {
+          "warm_queries": 600,
+          "queries": 200,
+          "warm_p95_ms": 9.35478775,
+          "ndcg10": 0.9141316041587552,
+          "recall10": 0.935,
+          "intruder_share": 0.0,
+          "short_top10_rows": 0,
+          "empty_top10_rows": 0
+        }
+      },
+      "phase": {
+        "memory": {
+          "client_peak_rss_bytes": 244318208,
+          "server_peak_rss_bytes": 3883335680,
+          "process_swap_before_bytes": {
+            "client": 0,
+            "server": 0
+          },
+          "process_swap_after_bytes": {
+            "client": 0,
+            "server": 0
+          }
+        },
+        "host_before": {
+          "utc": "2026-11-29T23:15:32.941107+00:00",
+          "loadavg": [
+            0.99072265625,
+            0.8583984375,
+            0.9921875
+          ],
+          "memory_bytes": {
+            "MemTotal": 33374674944,
+            "MemAvailable": 22354386944,
+            "SwapTotal": 33374072832,
+            "SwapFree": 26427088896
+          },
+          "swap_pages_since_boot": {
+            "pswpin": 26142035,
+            "pswpout": 37193354
+          },
+          "cpu0": {
+            "scaling_driver": "intel_pstate",
+            "scaling_governor": "powersave",
+            "scaling_cur_freq": "1063966",
+            "energy_performance_preference": "performance"
+          }
+        },
+        "host_after": {
+          "utc": "2026-11-29T23:16:01.266174+00:00",
+          "loadavg": [
+            1.0400390625,
+            0.87158203125,
+            0.9931640625
+          ],
+          "memory_bytes": {
+            "MemTotal": 33374674944,
+            "MemAvailable": 22393348096,
+            "SwapTotal": 33374072832,
+            "SwapFree": 26269270016
+          },
+          "swap_pages_since_boot": {
+            "pswpin": 26142087,
+            "pswpout": 37230027
+          },
+          "cpu0": {
+            "scaling_driver": "intel_pstate",
+            "scaling_governor": "powersave",
+            "scaling_cur_freq": "1358588",
+            "energy_performance_preference": "performance"
+          }
+        },
+        "whole_worker_wall_ms_including_shutdown": 28324.809773941524,
+        "phase_evidence": {
+          "path": "~/ai/inkling-local/scale1m/work/s4_indexed_filter/attempt-01/workers/filter-filtered/phase.json",
+          "bytes": 1926,
+          "sha256": "54ec8ef4fb6e81e20fd0ace49f6c2709805bf28b69cfb78366193ed6a9f02d97"
+        },
+        "reopen_ms": 13194.708515075035,
+        "health": {
+          "status": "green",
+          "optimizer_status": "ok",
+          "indexed_vectors_count": 1000000,
+          "points_count": 1000000,
+          "segments_count": 4,
+          "config": {
+            "params": {
+              "vectors": {
+                "dense": {
+                  "size": 768,
+                  "distance": "Cosine",
+                  "memory": "cached",
+                  "datatype": "float32"
+                }
+              },
+              "shard_number": 1,
+              "replication_factor": 1,
+              "write_consistency_factor": 1,
+              "on_disk_payload": true,
+              "payload": {
+                "memory": "cached"
+              }
+            },
+            "hnsw_config": {
+              "m": 16,
+              "ef_construct": 200,
+              "full_scan_threshold": 10,
+              "max_indexing_threads": 0,
+              "on_disk": false,
+              "memory": "cached"
+            },
+            "optimizer_config": {
+              "deleted_threshold": 0.2,
+              "vacuum_min_vector_number": 1000,
+              "default_segment_number": 1,
+              "max_segment_size": 1048576,
+              "memmap_threshold": null,
+              "indexing_threshold": 1,
+              "flush_interval_sec": 5,
+              "max_optimization_threads": 1,
+              "prevent_unoptimized": null
+            },
+            "wal_config": {
+              "wal_capacity_mb": 32,
+              "wal_segments_ahead": 0,
+              "wal_retain_closed": 1
+            },
+            "quantization_config": null
+          },
+          "payload_schema": {
+            "dataset": {
+              "data_type": "keyword",
+              "points": 1000000
+            }
+          },
+          "update_queue": {
+            "length": 0
+          },
+          "created_at": "2026-11-24T20:04:21.444Z"
+        },
+        "graph_coverage": {
+          "passed": true,
+          "dense_graphs": 3,
+          "count_by_live_graph": {
+            "data/collections/part4_local/0/segments/1ea82043-0b25-42e5-9356-49601699c6b2": 300864,
+            "data/collections/part4_local/0/segments/2b87865b-0f64-49c9-941c-a79cc09352b8": 349568,
+            "data/collections/part4_local/0/segments/e2918bdd-4080-48cb-aa2e-bbbb7c87a42a": 349568
+          },
+          "persisted_dense_vectors": 1000000
+        },
+        "graph_before": {
+          "path": "~/ai/inkling-local/scale1m/work/s4_indexed_filter/attempt-01/workers/filter-filtered/filter-filtered-graph-before.json",
+          "bytes": 1992,
+          "sha256": "667c25a37c2cf21a326cac64fa4cfb1917ee02943a00a7abb80fed1b113a20d1"
+        },
+        "graph_live": {
+          "unchanged": true,
+          "diff": {
+            "added": [],
+            "removed": [],
+            "changed": []
+          }
+        },
+        "graph_after_stop": {
+          "unchanged": true,
+          "diff": {
+            "added": [],
+            "removed": [],
+            "changed": []
+          }
+        },
+        "native_memory": {
+          "pid": 8,
+          "status": {
+            "VmRSS_bytes": 3797778432,
+            "RssAnon_bytes": 305201152,
+            "RssFile_bytes": 3492577280
+          },
+          "smaps_rollup": {
+            "Pss_bytes": 3757649920,
+            "Shared_Clean_bytes": 77393920,
+            "Private_Dirty_bytes": 305201152
+          },
+          "native_collection_memory_raw": {
+            "result": {
+              "total": {
+                "disk_bytes": 3470885730,
+                "ram_bytes": 64515076,
+                "cached_bytes": 3398804019,
+                "expected_cache_bytes": 3399705621
+              },
+              "vectors": [
+                {
+                  "name": "dense",
+                  "storage": {
+                    "disk_bytes": 3073173702,
+                    "ram_bytes": 0,
+                    "cached_bytes": 3072125036,
+                    "expected_cache_bytes": 3073173702
+                  },
+                  "index": {
+                    "disk_bytes": 65205319,
+                    "ram_bytes": 0,
+                    "cached_bytes": 65205319,
+                    "expected_cache_bytes": 65205319
+                  }
+                }
+              ],
+              "sparse_vectors": [],
+              "payload": {
+                "disk_bytes": 261326600,
+                "ram_bytes": 0,
+                "cached_bytes": 243397952,
+                "expected_cache_bytes": 261326600
+              },
+              "payload_index": [
+                {
+                  "name": "dataset",
+                  "usage": {
+                    "disk_bytes": 50055085,
+                    "ram_bytes": 28140076,
+                    "cached_bytes": 5238848,
+                    "expected_cache_bytes": 0
+                  }
+                }
+              ],
+              "other": {
+                "id_tracker": {
+                  "disk_bytes": 21125024,
+                  "ram_bytes": 36375000,
+                  "cached_bytes": 12836864,
+                  "expected_cache_bytes": 0
+                }
+              }
+            },
+            "status": "ok",
+            "time": 0.001117617
+          },
+          "interpretation": "OS process accounting and native component estimates have different scopes; native estimates omit some allocator/third-party overhead."
+        }
+      },
+      "warm_p50_ms": 6.710008,
+      "warm_p99_ms": 9.687733,
+      "warm_mean_ms": 5.375850473663975,
+      "peak_server_rss_bytes": 3883335680,
+      "peak_client_rss_bytes": 244318208,
+      "vs_original_unindexed": {
+        "original_raw": {
+          "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate5_local/raw/S4-filtered.jsonl",
+          "bytes": 1591810,
+          "sha256": "a63544a3d99d0b6ed591b7545bf77c8d614c871ec0779c1ba70faa2f7af00b6b"
+        },
+        "original": {
+          "warm_p50_ms": 212.541465,
+          "warm_p95_ms": 219.059068,
+          "warm_p99_ms": 232.755798,
+          "warm_mean_ms": 191.85461996885815,
+          "ndcg10": 0.6446444773798768,
+          "recall10": 0.6632745982458815,
+          "intruder_share": 0.0
+        },
+        "repeat0_mean_top10_overlap_with_original": 0.99919261822376,
+        "repeat0_identical_ordered_top10": 851,
+        "repeat0_questions": 867
+      }
+    }
+  },
+  "original_index_unchanged": true,
+  "finished_utc": "2026-11-29T23:16:03.917258+00:00"
+}

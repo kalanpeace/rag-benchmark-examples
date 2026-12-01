@@ -1,0 +1,991 @@
+{
+  "begin_utc": "2026-11-24T20:59:42.803882+00:00",
+  "cold": {
+    "agreement": 0.97,
+    "cache_temperature": "cold",
+    "cache_temperature_counts": {
+      "cold": 3,
+      "warm": 7
+    },
+    "cache_temperatures": [
+      "cold",
+      "cold",
+      "cold",
+      "warm",
+      "warm",
+      "warm",
+      "warm",
+      "warm",
+      "warm",
+      "warm"
+    ],
+    "client_p50_ms": 349.97357350000004,
+    "client_p95_ms": 536.4679132999997,
+    "client_p99_ms": 600.8972738599999,
+    "connection_policy": "new SDK client for each of the 10 probes",
+    "empty_top10_rows": 0,
+    "execution_p50_ms": 206.5,
+    "execution_p95_ms": 386.99999999999983,
+    "execution_p99_ms": 444.6,
+    "first_client_ms": 617.004614,
+    "first_execution_ms": 459,
+    "first_server_ms": 460,
+    "idle_seconds": 3600.015887,
+    "last_namespace_activity_utc": "2026-11-24T21:38:32.927336+00:00",
+    "max_exhaustive_search_count": 0,
+    "ndcg10": 0.05249810332008934,
+    "queries": 10,
+    "raw": {
+      "bytes": 13216,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/after_one_hour_idle.jsonl",
+      "sha256": "20197c47737411de2e987caa97d2b61ffe089d0427c494133b0dc2fac0b176a9"
+    },
+    "recall10": 0.1,
+    "required_idle_seconds": 3600,
+    "server_p50_ms": 206.5,
+    "server_p95_ms": 387.54999999999984,
+    "server_p99_ms": 445.51000000000005,
+    "short_top10_rows": 0,
+    "timed_rows": 10,
+    "warm_queries": 10,
+    "warmup_queries": 0
+  },
+  "comparability": {
+    "cache": "Each reported cache temperature is the server observation.",
+    "latency": "Separate client wall, server total and server execution timings. No rank against local engines.",
+    "quality": "Frozen query IDs, candidate sets for each condition, official qrels, and exact cosine baselines."
+  },
+  "cost": {
+    "actual_billable_logical_bytes_queried": 18774643307896,
+    "actual_billable_logical_bytes_returned": 732240,
+    "actual_billable_logical_bytes_written": 3092240508,
+    "cap_usd": "20.00",
+    "estimated_usd": "5.136530326678204",
+    "ledger": {
+      "bytes": 268224,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/budget_ledger.json",
+      "sha256": "4887a53b9d3dc72606def040ef7a8e0ed8ec3e317f3e21f08e42c6fb250f5853"
+    },
+    "non_write_spend_usd": "0.01925464330789600",
+    "one_month_storage_usd": "1.02043936764",
+    "preflight": {
+      "bytes": 2991,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/turbopuffer_cost_estimate.json",
+      "sha256": "c44689254d40b4a673cefc2a4414b5f1261cdc08b1434559d863f9396adf882a"
+    },
+    "pricing_basis": "Meter-derived variable usage estimates. Metadata and root without meters use upper estimates.",
+    "remaining_cap_with_reserves_usd": "14.86806548105210400",
+    "request_counts": {
+      "after_one_hour_idle": 10,
+      "bright_eventual_warmups_and_timed": 361,
+      "bright_strong_warmups_and_timed": 361,
+      "filter_filtered_warmups_and_timed": 2611,
+      "filter_unfiltered_warmups_and_timed": 2611,
+      "first_measure_process": 1,
+      "fresh_connection_warm_server": 10,
+      "fresh_namespace_check": 1,
+      "metadata_index_poll": 9,
+      "native_exact_knn_bright": 117,
+      "network_after": 55,
+      "network_before": 55,
+      "post_index": 10,
+      "post_upload": 10,
+      "upload": 200
+    },
+    "return_rate": "The live page gives a volume-based return charge without a numeric rate. USD 1 is reserved separately for that uncertainty. The observed 100K responses returned 120 billable bytes for each top-10 ID-and-score result.",
+    "runtime_meter_guard": {
+      "expected_query_bytes_per_call": 3092240508,
+      "expected_return_bytes_per_top10": 120,
+      "max_query_bytes_per_call": 4000000000,
+      "max_query_usd": "0.03085200",
+      "max_return_bytes_all_queries": 3124224,
+      "max_return_bytes_per_query": 512,
+      "max_upload_bytes": 3156240508,
+      "max_upload_usd": "3.1562405080000",
+      "one_month_storage_reserve_usd": "1.04155936764",
+      "total_guard_with_reserves_usd": "5.2286518756400",
+      "unpriced_return_reserve_usd": "1.00",
+      "upload_headroom_bytes_per_row": 64
+    },
+    "settled_meter_and_estimate_usd": "3.11149515130789600",
+    "settled_plus_reserves_usd": "5.13193451894789600",
+    "source": {
+      "checked_utc": "2026-11-24T20:40:37.283593+00:00",
+      "date": "2026-11-24",
+      "quoted_rate_labels": [
+        "≤ $0.33 per GB",
+        "≤ $2.00 per GB",
+        "≤ $1.00 per PB",
+        "$16/month"
+      ],
+      "rate_basis": "Storage per GB-month, writes per GB, data queried per PB. Launch monthly minimum is an account-level floor.",
+      "url": "https://turbopuffer.com/pricing"
+    },
+    "unmetered_query_bytes_estimated": 480000000000,
+    "unpriced_return_reserved_usd": "1.00",
+    "write_spend_usd": "3.0922405080000"
+  },
+  "documents": 1000000,
+  "exact_audit": {
+    "agreement": 1.0,
+    "cache_temperature_counts": {
+      "hot": 117
+    },
+    "client_p50_ms": 2501.765561,
+    "client_p95_ms": 2973.3308847999992,
+    "client_p99_ms": 3522.8244131600013,
+    "empty_top10_rows": 0,
+    "exact_id_set_matches": 117,
+    "execution_p50_ms": 2432.0,
+    "execution_p95_ms": 2905.7999999999993,
+    "execution_p99_ms": 3451.240000000001,
+    "max_abs_cosine_diff_vs_local_float32": 2.9989089966875326e-07,
+    "max_exhaustive_search_count": 0,
+    "mismatches": [],
+    "ndcg10": 0.0984517623245569,
+    "queries": 117,
+    "raw": {
+      "bytes": 161940,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/native_exact_knn_bright.jsonl",
+      "sha256": "df007aa8242e95ecc8e1158eeb7235f22ad27f00284cd34cdbc1e44510b3354f"
+    },
+    "recall10": 0.15654397833885014,
+    "server_p50_ms": 2433.0,
+    "server_p95_ms": 2906.5999999999995,
+    "server_p99_ms": 3451.400000000001,
+    "short_top10_rows": 0,
+    "tie_aware_matches": 117,
+    "tie_cutoff_absolute_tolerance": 1e-06,
+    "timed_rows": 117,
+    "warm_queries": 117,
+    "warmup_queries": 0
+  },
+  "filter": {
+    "conditions": {
+      "filtered": {
+        "agreement": 0.9824682814302191,
+        "by_dataset": {
+          "bright-stackoverflow": {
+            "agreement": 0.9923076923076923,
+            "cache_temperature_counts": {
+              "hot": 351
+            },
+            "client_p50_ms": 53.54959,
+            "client_p95_ms": 81.437525,
+            "client_p99_ms": 108.1922975,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 13.0,
+            "execution_p95_ms": 30.5,
+            "execution_p99_ms": 56.0,
+            "intruder_share": 0.0,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.11498400080639885,
+            "queries": 117,
+            "recall10": 0.17528165092267656,
+            "server_p50_ms": 13.0,
+            "server_p95_ms": 31.0,
+            "server_p99_ms": 56.0,
+            "short_top10_rows": 0,
+            "timed_rows": 351
+          },
+          "codesearchnet": {
+            "agreement": 0.9675,
+            "cache_temperature_counts": {
+              "hot": 599,
+              "warm": 1
+            },
+            "client_p50_ms": 52.0629385,
+            "client_p95_ms": 82.48499549999998,
+            "client_p99_ms": 108.19173921999999,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 23.0,
+            "execution_p99_ms": 53.09999999999991,
+            "intruder_share": 0.0,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.9142848322593878,
+            "queries": 200,
+            "recall10": 0.935,
+            "server_p50_ms": 12.0,
+            "server_p95_ms": 23.049999999999955,
+            "server_p99_ms": 54.08999999999992,
+            "short_top10_rows": 0,
+            "timed_rows": 600
+          },
+          "cqadupstack": {
+            "agreement": 0.969,
+            "cache_temperature_counts": {
+              "hot": 599,
+              "warm": 1
+            },
+            "client_p50_ms": 52.073408,
+            "client_p95_ms": 75.41120414999999,
+            "client_p99_ms": 95.25791762,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 21.0,
+            "execution_p99_ms": 34.0,
+            "intruder_share": 0.0,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.4009295312089813,
+            "queries": 200,
+            "recall10": 0.5036488095238095,
+            "server_p50_ms": 12.0,
+            "server_p95_ms": 22.0,
+            "server_p99_ms": 35.0,
+            "short_top10_rows": 0,
+            "timed_rows": 600
+          },
+          "scifact": {
+            "agreement": 0.9963333333333334,
+            "cache_temperature_counts": {
+              "hot": 899,
+              "warm": 1
+            },
+            "client_p50_ms": 52.014705500000005,
+            "client_p95_ms": 78.6717318,
+            "client_p99_ms": 102.29953511,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 27.0,
+            "execution_p99_ms": 53.00999999999999,
+            "intruder_share": 0.0,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.8508469712245416,
+            "queries": 300,
+            "recall10": 0.9321111111111111,
+            "server_p50_ms": 12.0,
+            "server_p95_ms": 27.0,
+            "server_p99_ms": 53.01999999999998,
+            "short_top10_rows": 0,
+            "timed_rows": 900
+          },
+          "trec-covid": {
+            "agreement": 0.99,
+            "cache_temperature_counts": {
+              "hot": 150
+            },
+            "client_p50_ms": 52.5720655,
+            "client_p95_ms": 74.26677484999998,
+            "client_p99_ms": 83.73624137999995,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 21.549999999999983,
+            "execution_p99_ms": 38.059999999999945,
+            "intruder_share": 0.0,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.7972835102865905,
+            "queries": 50,
+            "recall10": 0.021291962836871917,
+            "server_p50_ms": 12.0,
+            "server_p95_ms": 21.549999999999983,
+            "server_p99_ms": 39.059999999999945,
+            "short_top10_rows": 0,
+            "timed_rows": 150
+          }
+        },
+        "cache_temperature_counts": {
+          "hot": 2598,
+          "warm": 3
+        },
+        "client_p50_ms": 52.269017,
+        "client_p95_ms": 78.670063,
+        "client_p99_ms": 104.65496,
+        "empty_top10_rows": 0,
+        "execution_p50_ms": 12.0,
+        "execution_p95_ms": 24.0,
+        "execution_p99_ms": 51.0,
+        "intruder_share": 0.0,
+        "max_exhaustive_search_count": 0,
+        "ndcg10": 0.6593013467932116,
+        "queries": 867,
+        "raw": {
+          "bytes": 3787600,
+          "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/filter_filtered_warmups_and_timed.jsonl",
+          "sha256": "ce569d8791e5364375265ebc3a2fab6babb331523292bb2c83524ecc75e33018"
+        },
+        "recall10": 0.6792798691325167,
+        "server_p50_ms": 12.0,
+        "server_p95_ms": 25.0,
+        "server_p99_ms": 51.0,
+        "short_top10_rows": 0,
+        "timed_rows": 2601,
+        "warm_queries": 2601,
+        "warmup_queries": 10
+      },
+      "unfiltered": {
+        "agreement": 0.9463667820069204,
+        "by_dataset": {
+          "bright-stackoverflow": {
+            "agreement": 0.9555555555555555,
+            "cache_temperature_counts": {
+              "hot": 351
+            },
+            "client_p50_ms": 53.258179,
+            "client_p95_ms": 82.54935900000001,
+            "client_p99_ms": 114.41817,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 30.5,
+            "execution_p99_ms": 63.5,
+            "intruder_share": 0.241025641025641,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.09895989960476348,
+            "queries": 117,
+            "recall10": 0.15272031662045157,
+            "server_p50_ms": 13.0,
+            "server_p95_ms": 31.0,
+            "server_p99_ms": 66.5,
+            "short_top10_rows": 0,
+            "timed_rows": 351
+          },
+          "codesearchnet": {
+            "agreement": 0.9254999999999999,
+            "cache_temperature_counts": {
+              "hot": 600
+            },
+            "client_p50_ms": 52.968477,
+            "client_p95_ms": 87.22966019999997,
+            "client_p99_ms": 133.8536028799999,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 37.09999999999991,
+            "execution_p99_ms": 73.01999999999998,
+            "intruder_share": 0.12150000000000001,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.9088493022457247,
+            "queries": 200,
+            "recall10": 0.93,
+            "server_p50_ms": 12.0,
+            "server_p95_ms": 37.09999999999991,
+            "server_p99_ms": 73.01999999999998,
+            "short_top10_rows": 0,
+            "timed_rows": 600
+          },
+          "cqadupstack": {
+            "agreement": 0.9154999999999999,
+            "cache_temperature_counts": {
+              "hot": 599,
+              "warm": 1
+            },
+            "client_p50_ms": 53.2135665,
+            "client_p95_ms": 84.93343894999997,
+            "client_p99_ms": 127.73525090999999,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 33.09999999999991,
+            "execution_p99_ms": 67.00999999999999,
+            "intruder_share": 0.169,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.37460757233970415,
+            "queries": 200,
+            "recall10": 0.46656547619047617,
+            "server_p50_ms": 12.0,
+            "server_p95_ms": 36.0,
+            "server_p99_ms": 67.00999999999999,
+            "short_top10_rows": 0,
+            "timed_rows": 600
+          },
+          "scifact": {
+            "agreement": 0.9706666666666667,
+            "cache_temperature_counts": {
+              "cold": 1,
+              "hot": 895,
+              "warm": 4
+            },
+            "client_p50_ms": 53.47733650000001,
+            "client_p95_ms": 88.90681514999993,
+            "client_p99_ms": 124.62689647999994,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 36.0,
+            "execution_p99_ms": 65.01999999999998,
+            "intruder_share": 0.5640000000000001,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.7544257737230987,
+            "queries": 300,
+            "recall10": 0.8452222222222223,
+            "server_p50_ms": 13.0,
+            "server_p95_ms": 36.049999999999955,
+            "server_p99_ms": 65.01999999999998,
+            "short_top10_rows": 0,
+            "timed_rows": 900
+          },
+          "trec-covid": {
+            "agreement": 0.986,
+            "cache_temperature_counts": {
+              "hot": 150
+            },
+            "client_p50_ms": 53.176193,
+            "client_p95_ms": 86.04252075,
+            "client_p99_ms": 114.38805785999976,
+            "empty_top10_rows": 0,
+            "execution_p50_ms": 12.0,
+            "execution_p95_ms": 27.099999999999966,
+            "execution_p99_ms": 55.50999999999999,
+            "intruder_share": 0.0,
+            "max_exhaustive_search_count": 0,
+            "ndcg10": 0.796259258120494,
+            "queries": 50,
+            "recall10": 0.021291962836871917,
+            "server_p50_ms": 13.0,
+            "server_p95_ms": 27.64999999999995,
+            "server_p99_ms": 55.50999999999999,
+            "short_top10_rows": 0,
+            "timed_rows": 150
+          }
+        },
+        "cache_temperature_counts": {
+          "cold": 1,
+          "hot": 2595,
+          "warm": 5
+        },
+        "client_p50_ms": 53.252677,
+        "client_p95_ms": 86.492759,
+        "client_p99_ms": 129.240141,
+        "empty_top10_rows": 0,
+        "execution_p50_ms": 12.0,
+        "execution_p95_ms": 35.0,
+        "execution_p99_ms": 67.0,
+        "intruder_share": 0.2946943483275663,
+        "max_exhaustive_search_count": 0,
+        "ndcg10": 0.6163902862673557,
+        "queries": 867,
+        "raw": {
+          "bytes": 3834404,
+          "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/filter_unfiltered_warmups_and_timed.jsonl",
+          "sha256": "09a2da8d6f448600d5d7289a2ba3255ac11186fd87261e6b2f48452104a15ee2"
+        },
+        "recall10": 0.636462095837599,
+        "server_p50_ms": 12.0,
+        "server_p95_ms": 36.0,
+        "server_p99_ms": 67.0,
+        "short_top10_rows": 0,
+        "timed_rows": 2601,
+        "warm_queries": 2601,
+        "warmup_queries": 10
+      }
+    },
+    "queries": 867
+  },
+  "finish_utc": "2026-11-24T22:38:40.532429+00:00",
+  "first_fresh_pooled_client": {
+    "agreement": 1.0,
+    "cache_temperature_counts": {
+      "hot": 1
+    },
+    "client_p50_ms": 150.728314,
+    "client_p95_ms": 150.728314,
+    "client_p99_ms": 150.728314,
+    "empty_top10_rows": 0,
+    "execution_p50_ms": 9.0,
+    "execution_p95_ms": 9.0,
+    "execution_p99_ms": 9.0,
+    "max_exhaustive_search_count": 0,
+    "ndcg10": 0.0,
+    "queries": 1,
+    "raw": {
+      "bytes": 1318,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/first_measure_process.jsonl",
+      "sha256": "1b457329c9cd9e32be48f851efb345b69e9932f0800f8d1eef2535c5c924e76c"
+    },
+    "recall10": 0.0,
+    "server_p50_ms": 9.0,
+    "server_p95_ms": 9.0,
+    "server_p99_ms": 9.0,
+    "short_top10_rows": 0,
+    "timed_rows": 1,
+    "warm_queries": 1,
+    "warmup_queries": 0
+  },
+  "fresh_connection_warm_server": {
+    "agreement": 0.97,
+    "cache_temperature_counts": {
+      "hot": 10
+    },
+    "client_p50_ms": 164.258237,
+    "client_p95_ms": 176.15299445,
+    "client_p99_ms": 177.41235329,
+    "empty_top10_rows": 0,
+    "execution_p50_ms": 12.5,
+    "execution_p95_ms": 16.549999999999997,
+    "execution_p99_ms": 16.91,
+    "max_exhaustive_search_count": 0,
+    "ndcg10": 0.05249810332008934,
+    "queries": 10,
+    "raw": {
+      "bytes": 13223,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/fresh_connection_warm_server.jsonl",
+      "sha256": "052f8942c057bd830d89a595bcc02a54c85e6b6bda4fdd4cd59e95e2e8b4b7f4"
+    },
+    "recall10": 0.1,
+    "server_p50_ms": 13.5,
+    "server_p95_ms": 17.099999999999998,
+    "server_p99_ms": 17.82,
+    "short_top10_rows": 0,
+    "timed_rows": 10,
+    "warm_queries": 10,
+    "warmup_queries": 0
+  },
+  "lock_events": {
+    "bytes": 5534,
+    "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/timing_lock.jsonl",
+    "sha256": "1b25dc285f3118a335f043b2c6f5474d12c91bc0845036332abc381109a6dccd"
+  },
+  "namespace": "bench-mixed-scale1m-768f32-v1",
+  "namespace_left_in_place": true,
+  "namespace_preflight": {
+    "checked_utc": "2026-11-24T20:59:43.196297+00:00",
+    "exact_collision": false
+  },
+  "network": {
+    "after": {
+      "at_utc": "2026-11-24T22:38:40.516523+00:00",
+      "conservative_get_calls": 55,
+      "dns_ms_first": 0.220895,
+      "host": "gcp-us-east4.turbopuffer.com",
+      "http_keepalive_get_root_ms": {
+        "max": 40.190444,
+        "mean": 30.72300214,
+        "min": 26.730591,
+        "n": 50,
+        "p50": 29.6310675,
+        "p95": 36.601754199999995,
+        "p99": 38.76145259
+      },
+      "http_keepalive_get_root_raw_ms": [
+        36.213834,
+        31.983169,
+        28.136902,
+        28.768105,
+        34.916798,
+        32.354039,
+        28.941589,
+        27.273674,
+        26.886459,
+        27.692484,
+        29.628798,
+        30.779177,
+        28.490652,
+        37.274135,
+        31.652748,
+        28.28165,
+        31.702006,
+        36.203422,
+        36.298196,
+        32.020341,
+        35.137346,
+        33.267518,
+        34.43462,
+        28.743174,
+        30.303141,
+        32.781031,
+        26.874617,
+        27.381272,
+        29.633337,
+        29.443805,
+        34.450277,
+        30.278496,
+        27.820501,
+        28.276584,
+        27.495387,
+        28.299007,
+        27.636169,
+        29.894139,
+        34.436673,
+        27.642291,
+        26.948046,
+        40.190444,
+        27.508863,
+        27.849194,
+        36.85012,
+        26.948211,
+        34.098199,
+        27.967722,
+        31.331154,
+        26.730591
+      ],
+      "namespace_activity": false,
+      "note": "TCP connect is ~1 network RTT; keep-alive GET / is 1 HTTP round trip on an open TLS connection with no namespace work",
+      "raw": {
+        "bytes": 1864,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/network_after.json",
+        "sha256": "9b8a9ecc53117ffcf745fb9e6ede34c102c5884003115f714577dba194b636e1"
+      },
+      "resolved_ip": "35.245.112.152",
+      "tcp_connect_ms": {
+        "max": 44.660677,
+        "mean": 35.96422486666666,
+        "min": 29.753947,
+        "n": 30,
+        "p50": 35.622214,
+        "p95": 41.54694844999999,
+        "p99": 44.319471990000004
+      },
+      "tcp_plus_tls_ms": {
+        "max": 81.065672,
+        "mean": 74.49620246666667,
+        "min": 68.10203899999999,
+        "n": 30,
+        "p50": 74.527199,
+        "p95": 79.91449114999999,
+        "p99": 80.80329827
+      },
+      "tls_handshake_ms": {
+        "max": 45.786208,
+        "mean": 38.5319776,
+        "min": 33.138379,
+        "n": 30,
+        "p50": 38.2553175,
+        "p95": 43.372223899999995,
+        "p99": 45.205596390000004
+      }
+    },
+    "before": {
+      "at_utc": "2026-11-24T20:59:47.497592+00:00",
+      "conservative_get_calls": 55,
+      "dns_ms_first": 0.205992,
+      "host": "gcp-us-east4.turbopuffer.com",
+      "http_keepalive_get_root_ms": {
+        "max": 41.09959,
+        "mean": 33.59030808,
+        "min": 27.840542,
+        "n": 50,
+        "p50": 33.775445500000004,
+        "p95": 39.128563299999996,
+        "p99": 40.709864089999996
+      },
+      "http_keepalive_get_root_raw_ms": [
+        34.984051,
+        40.304231,
+        29.4999,
+        33.222781,
+        28.908566,
+        32.76347,
+        28.783564,
+        32.157973,
+        34.53648,
+        30.052678,
+        30.722573,
+        33.788716,
+        35.95057,
+        33.534476,
+        34.012821,
+        38.025302,
+        30.085226,
+        36.679784,
+        29.683303,
+        31.921816,
+        39.552862,
+        37.570498,
+        35.800372,
+        30.782646,
+        36.76774,
+        32.446203,
+        38.513287,
+        34.748353,
+        28.618149,
+        36.354305,
+        38.609976,
+        28.316131,
+        27.840542,
+        37.451667,
+        41.09959,
+        31.501892,
+        36.601077,
+        28.349679,
+        34.051124,
+        32.664267,
+        36.092896,
+        30.216803,
+        30.694794,
+        33.762175,
+        33.334542,
+        34.57175,
+        35.082733,
+        30.288285,
+        33.887735,
+        34.32505
+      ],
+      "namespace_activity": false,
+      "note": "TCP connect is ~1 network RTT; keep-alive GET / is 1 HTTP round trip on an open TLS connection with no namespace work",
+      "raw": {
+        "bytes": 1877,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/network_before.json",
+        "sha256": "d7421118f97304d19e3564490bdd2ac850ef865e0a6e15ded170a57a116574f8"
+      },
+      "resolved_ip": "35.245.112.152",
+      "tcp_connect_ms": {
+        "max": 40.570466,
+        "mean": 30.520133866666658,
+        "min": 23.885264,
+        "n": 30,
+        "p50": 29.496816,
+        "p95": 37.56903924999999,
+        "p99": 40.08588789
+      },
+      "tcp_plus_tls_ms": {
+        "max": 144.941427,
+        "mean": 77.85941606666667,
+        "min": 59.413844,
+        "n": 30,
+        "p50": 70.46686700000001,
+        "p95": 127.6994587,
+        "p99": 140.44855850000002
+      },
+      "tls_handshake_ms": {
+        "max": 118.357466,
+        "mean": 47.33928219999999,
+        "min": 31.990964,
+        "n": 30,
+        "p50": 38.933997500000004,
+        "p95": 102.3674963,
+        "p99": 114.13681673000002
+      }
+    }
+  },
+  "protocol": {
+    "bytes": 42419,
+    "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/protocol.json",
+    "sha256": "f359ba0f34025ce9f338db287f2e149d8daae0ca14a193868e47a73f3edc3f77"
+  },
+  "region": "gcp-us-east4",
+  "runtime": {
+    "client_memory_scope": "Python runner only, including local vector preparation and SDK",
+    "client_peak_rss_kib": 3865520,
+    "provider_memory": "Managed server memory is unavailable from these endpoints."
+  },
+  "runtime_files": [
+    {
+      "bytes": 13216,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/after_one_hour_idle.jsonl",
+      "sha256": "20197c47737411de2e987caa97d2b61ffe089d0427c494133b0dc2fac0b176a9"
+    },
+    {
+      "bytes": 499720,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/bright_eventual_warmups_and_timed.jsonl",
+      "sha256": "0334f482ada55d82a5fda876b4f4aa6b2ae0a01058ee8775d54de657be4869d2"
+    },
+    {
+      "bytes": 502532,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/bright_strong_warmups_and_timed.jsonl",
+      "sha256": "bf2b8e12a2abcc8a895f36087fec61c2ee0b910ccaddd0b38f6e98138d479b66"
+    },
+    {
+      "bytes": 3787600,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/filter_filtered_warmups_and_timed.jsonl",
+      "sha256": "ce569d8791e5364375265ebc3a2fab6babb331523292bb2c83524ecc75e33018"
+    },
+    {
+      "bytes": 3834404,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/filter_unfiltered_warmups_and_timed.jsonl",
+      "sha256": "09a2da8d6f448600d5d7289a2ba3255ac11186fd87261e6b2f48452104a15ee2"
+    },
+    {
+      "bytes": 1318,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/first_measure_process.jsonl",
+      "sha256": "1b457329c9cd9e32be48f851efb345b69e9932f0800f8d1eef2535c5c924e76c"
+    },
+    {
+      "bytes": 13223,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/fresh_connection_warm_server.jsonl",
+      "sha256": "052f8942c057bd830d89a595bcc02a54c85e6b6bda4fdd4cd59e95e2e8b4b7f4"
+    },
+    {
+      "bytes": 2998,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/index_metadata.jsonl",
+      "sha256": "2a446599ba84549ae0628634bfee40db0c7dece613cff8a8dd044d6777529119"
+    },
+    {
+      "bytes": 161940,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/native_exact_knn_bright.jsonl",
+      "sha256": "df007aa8242e95ecc8e1158eeb7235f22ad27f00284cd34cdbc1e44510b3354f"
+    },
+    {
+      "bytes": 1864,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/network_after.json",
+      "sha256": "9b8a9ecc53117ffcf745fb9e6ede34c102c5884003115f714577dba194b636e1"
+    },
+    {
+      "bytes": 1877,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/network_before.json",
+      "sha256": "d7421118f97304d19e3564490bdd2ac850ef865e0a6e15ded170a57a116574f8"
+    },
+    {
+      "bytes": 13435,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/post_index.jsonl",
+      "sha256": "961b257ecb129ce4e63650fa8785679816a5ff6da1020610c91465386e596544"
+    },
+    {
+      "bytes": 13518,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/post_upload.jsonl",
+      "sha256": "bbe3202ad77dcb5e34f438cada07a3f398cec233512122c08fa87d7585357088"
+    },
+    {
+      "bytes": 5534,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/timing_lock.jsonl",
+      "sha256": "1b25dc285f3118a335f043b2c6f5474d12c91bc0845036332abc381109a6dccd"
+    },
+    {
+      "bytes": 55256,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/upload.jsonl",
+      "sha256": "a09ccb6a69a28cb0cf46b11865db3dd4eb867c17cd8527c03012635893336c63"
+    }
+  ],
+  "status": "complete",
+  "upload": {
+    "batches": 200,
+    "billable_logical_bytes_written": 3092240508,
+    "first_queryable_after_last_ack_seconds": 0.3169297620188445,
+    "index_poll_interval_seconds": 5,
+    "index_seconds": 31.81864776602015,
+    "index_status": "up-to-date",
+    "index_timeline": {
+      "bytes": 2998,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/index_metadata.jsonl",
+      "sha256": "2a446599ba84549ae0628634bfee40db0c7dece613cff8a8dd044d6777529119"
+    },
+    "last_ack_utc": "2026-11-24T21:27:19.022395+00:00",
+    "metadata_ready": {
+      "approx_logical_bytes": 3092240508,
+      "approx_row_count": 1000000,
+      "at_utc": "2026-11-24T21:27:50.841042+00:00",
+      "client_ms": 65.6969629926607,
+      "effective_unindexed_bytes_for_pacing": 0,
+      "phase": "post_upload_index_readiness",
+      "seconds_after_last_ack": 31.81864776602015,
+      "status": "up-to-date",
+      "unindexed_bytes": null,
+      "unindexed_rows": null
+    },
+    "pacing_unindexed_bytes": 1750000000,
+    "post_index": {
+      "agreement": 0.97,
+      "cache_temperature_counts": {
+        "hot": 10
+      },
+      "client_p50_ms": 56.39915,
+      "client_p95_ms": 75.85490069999997,
+      "client_p99_ms": 82.27248894,
+      "empty_top10_rows": 0,
+      "execution_p50_ms": 11.5,
+      "execution_p95_ms": 19.199999999999996,
+      "execution_p99_ms": 20.64,
+      "max_exhaustive_search_count": 0,
+      "ndcg10": 0.05249810332008934,
+      "queries": 10,
+      "raw": {
+        "bytes": 13435,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/post_index.jsonl",
+        "sha256": "961b257ecb129ce4e63650fa8785679816a5ff6da1020610c91465386e596544"
+      },
+      "recall10": 0.1,
+      "server_p50_ms": 12.0,
+      "server_p95_ms": 19.199999999999996,
+      "server_p99_ms": 20.64,
+      "short_top10_rows": 0,
+      "timed_rows": 10,
+      "warm_queries": 10,
+      "warmup_queries": 0
+    },
+    "post_upload": {
+      "agreement": 0.97,
+      "cache_temperature_counts": {
+        "hot": 9,
+        "warm": 1
+      },
+      "client_p50_ms": 85.300342,
+      "client_p95_ms": 195.52161559999985,
+      "client_p99_ms": 244.65061832,
+      "empty_top10_rows": 0,
+      "execution_p50_ms": 40.5,
+      "execution_p95_ms": 58.09999999999998,
+      "execution_p99_ms": 66.02000000000001,
+      "max_exhaustive_search_count": 75000,
+      "ndcg10": 0.05249810332008934,
+      "queries": 10,
+      "raw": {
+        "bytes": 13518,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/post_upload.jsonl",
+        "sha256": "bbe3202ad77dcb5e34f438cada07a3f398cec233512122c08fa87d7585357088"
+      },
+      "recall10": 0.1,
+      "server_p50_ms": 41.0,
+      "server_p95_ms": 58.09999999999998,
+      "server_p99_ms": 66.02000000000001,
+      "short_top10_rows": 0,
+      "timed_rows": 10,
+      "warm_queries": 10,
+      "warmup_queries": 0
+    },
+    "raw": {
+      "bytes": 55256,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/upload.jsonl",
+      "sha256": "a09ccb6a69a28cb0cf46b11865db3dd4eb867c17cd8527c03012635893336c63"
+    },
+    "rows": 1000000,
+    "rows_per_batch": 5000,
+    "started_utc": "2026-11-24T20:59:47.512894+00:00",
+    "upload_wall_seconds": 1651.540289787983
+  },
+  "warm": {
+    "eventual": {
+      "agreement": 0.9555555555555555,
+      "cache_temperature_counts": {
+        "hot": 351
+      },
+      "client_p50_ms": 45.687963,
+      "client_p95_ms": 54.208427,
+      "client_p99_ms": 77.7902045,
+      "empty_top10_rows": 0,
+      "execution_p50_ms": 4.0,
+      "execution_p95_ms": 5.0,
+      "execution_p99_ms": 6.0,
+      "max_exhaustive_search_count": 0,
+      "ndcg10": 0.09895989960476348,
+      "queries": 117,
+      "raw": {
+        "bytes": 499720,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/bright_eventual_warmups_and_timed.jsonl",
+        "sha256": "0334f482ada55d82a5fda876b4f4aa6b2ae0a01058ee8775d54de657be4869d2"
+      },
+      "recall10": 0.15272031662045157,
+      "server_p50_ms": 5.0,
+      "server_p95_ms": 6.0,
+      "server_p99_ms": 6.0,
+      "short_top10_rows": 0,
+      "timed_rows": 351,
+      "warm_queries": 351,
+      "warmup_queries": 10
+    },
+    "strong": {
+      "agreement": 0.9555555555555555,
+      "cache_temperature_counts": {
+        "hot": 351
+      },
+      "client_p50_ms": 52.454242,
+      "client_p95_ms": 80.9578575,
+      "client_p99_ms": 101.433968,
+      "empty_top10_rows": 0,
+      "execution_p50_ms": 11.0,
+      "execution_p95_ms": 16.5,
+      "execution_p99_ms": 24.5,
+      "max_exhaustive_search_count": 0,
+      "ndcg10": 0.09895989960476348,
+      "queries": 117,
+      "raw": {
+        "bytes": 502532,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate6_turbo/raw/bright_strong_warmups_and_timed.jsonl",
+        "sha256": "bf2b8e12a2abcc8a895f36087fec61c2ee0b910ccaddd0b38f6e98138d479b66"
+      },
+      "recall10": 0.15272031662045157,
+      "server_p50_ms": 12.0,
+      "server_p95_ms": 17.0,
+      "server_p99_ms": 24.5,
+      "short_top10_rows": 0,
+      "timed_rows": 351,
+      "warm_queries": 351,
+      "warmup_queries": 10
+    }
+  }
+}

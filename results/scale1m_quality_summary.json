@@ -1,0 +1,733 @@
+{
+  "baselines": {
+    "bright-stackoverflow": {
+      "documents": 100000,
+      "methods": {
+        "bm25": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.16841670644152593,
+          "recall10": 0.2036768774285643
+        },
+        "hybrid_rrf": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.21189748977882156,
+          "recall10": 0.2564768240206836
+        },
+        "numpy_exact": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.11498400080639887,
+          "recall10": 0.17528165092267656
+        }
+      },
+      "queries": 117,
+      "raw": {
+        "bytes": 222198,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/S1.jsonl",
+        "sha256": "cca8173a5767cf72c627d247f5a1f2a550e54db56b1599c43c1fb51c0b6e8547"
+      }
+    },
+    "codesearchnet": {
+      "documents": 266286,
+      "methods": {
+        "bm25": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.6120961970351232,
+          "recall10": 0.675
+        },
+        "hybrid_rrf": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.8547875294273409,
+          "recall10": 0.935
+        },
+        "numpy_exact": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.9191316041587553,
+          "recall10": 0.94
+        }
+      },
+      "queries": 200,
+      "raw": {
+        "bytes": 263446,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/baseline_codesearchnet.jsonl",
+        "sha256": "c0b9aec5034acee8975f7223e6850ea70a5eafab647d49f8515f79daa34b30ca"
+      }
+    },
+    "cqadupstack": {
+      "documents": 457199,
+      "methods": {
+        "bm25": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.2666613200362753,
+          "recall10": 0.3370952380952381
+        },
+        "hybrid_rrf": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.359694542245714,
+          "recall10": 0.46080952380952384
+        },
+        "numpy_exact": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.4059038048562047,
+          "recall10": 0.5092738095238096
+        }
+      },
+      "queries": 200,
+      "raw": {
+        "bytes": 252201,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/baseline_cqadupstack.jsonl",
+        "sha256": "9935d6404d350a9f4bca893c71d7aa0a53cbdde1187e196c584ca12b47a58230"
+      }
+    },
+    "scifact": {
+      "documents": 5183,
+      "methods": {
+        "bm25": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.6646598637127541,
+          "recall10": 0.7849444444444444
+        },
+        "hybrid_rrf": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.762752199657883,
+          "recall10": 0.8884444444444444
+        },
+        "numpy_exact": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.8508469712245416,
+          "recall10": 0.9321111111111111
+        }
+      },
+      "queries": 300,
+      "raw": {
+        "bytes": 284567,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/baseline_scifact.jsonl",
+        "sha256": "6655ef947c8d8adaed4340f49366e8beec5c283775fd5b1affe29356495d670a"
+      }
+    },
+    "trec-covid": {
+      "documents": 171332,
+      "methods": {
+        "bm25": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.5863535935143948,
+          "recall10": 0.016105236600038538
+        },
+        "hybrid_rrf": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.7725981263641596,
+          "recall10": 0.02002756099301652
+        },
+        "numpy_exact": {
+          "intruder_share": 0.0,
+          "ndcg10": 0.7953352105845846,
+          "recall10": 0.0212605656626176
+        }
+      },
+      "queries": 50,
+      "raw": {
+        "bytes": 57100,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/baseline_trec-covid.jsonl",
+        "sha256": "1d0dc87c885e9a71b1d29c6a1a0d0333d91ff7b211b69720bf77d2c24797fbc1"
+      }
+    }
+  },
+  "gate1_parity": {
+    "bright-stackoverflow": {
+      "exact_means": 6,
+      "exact_rows": 351,
+      "reversed_prefix": ""
+    },
+    "scifact": {
+      "exact_means": 4,
+      "exact_rows": 600,
+      "reversed_prefix": "scifact:"
+    }
+  },
+  "inputs": {
+    "baseline_repro": {
+      "bytes": 8841,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gates/baseline_repro.json",
+      "sha256": "b645a6aa66c14aa9cea76cd69ec4d87a97a69f50db5e3f95358b2efe0c922a06"
+    },
+    "bm25": {
+      "bytes": 7562,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_bm25/rank_index.json",
+      "sha256": "5fe1f0b38ff6fa2629bf0247aac4fbca9a70a73316c95cebda26059cd7f9e505"
+    },
+    "catalog": {
+      "bytes": 26679,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_bundles/bundle_catalog.json",
+      "sha256": "ebf46c0020cf5ad03b237ee9f53238b463f16d9df37410d2a2cf3352994571f3"
+    },
+    "data_plan": {
+      "bytes": 34576,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/data_plan.json",
+      "sha256": "57402b2c8e0245aa99bc77ed62d34bf70e67037355e8c37027b0dfceb0015070"
+    },
+    "gate1_raw": {
+      "bytes": 338495,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate1_baselines/per_query.jsonl",
+      "sha256": "9c11ee38b48e90c26140e9765d5fb218f9b19bd6a2869f38594be52116a51435"
+    },
+    "numpy_exact": {
+      "bytes": 6057,
+      "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_exact/rank_index.json",
+      "sha256": "403b2e0e53bbc7862c0a0e37be79f0346daebb3c5e038516b09fcf3879dda194"
+    },
+    "retrieval_eval": {
+      "bytes": 22574,
+      "path": "~/dev/inkling-local-scale1m/addons/part4_local/retrieval_eval.py",
+      "sha256": "f54baf7a3cd3f4916660f8faca4d643eafe32dbd512164a33ac5b27805bfbffe"
+    }
+  },
+  "raw_rows": 8604,
+  "schema_version": 1,
+  "settings": {
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 42,
+    "candidate_depth": 50,
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "stages": {
+    "S1": {
+      "datasets": {
+        "bright-stackoverflow": {
+          "methods": {
+            "bm25": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.16841670644152593,
+              "recall10": 0.2036768774285643
+            },
+            "hybrid_rrf": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.21189748977882156,
+              "recall10": 0.2564768240206836
+            },
+            "numpy_exact": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.11498400080639887,
+              "recall10": 0.17528165092267656
+            }
+          },
+          "queries": 117
+        }
+      },
+      "documents": 100000,
+      "raw": {
+        "bytes": 222198,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/S1.jsonl",
+        "sha256": "cca8173a5767cf72c627d247f5a1f2a550e54db56b1599c43c1fb51c0b6e8547"
+      }
+    },
+    "S2": {
+      "datasets": {
+        "bright-stackoverflow": {
+          "methods": {
+            "bm25": {
+              "drop": 0.013253588913137467,
+              "drop_ci95": [
+                -0.001422875031177895,
+                0.029537062327941326
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0008547008547008547,
+              "ndcg10": 0.18167029535466342,
+              "recall10": 0.220716627801648
+            },
+            "hybrid_rrf": {
+              "drop": -0.002379040777778018,
+              "drop_ci95": [
+                -0.02025107221153781,
+                0.016349505213733746
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.20951844900104358,
+              "recall10": 0.27459925239952226
+            },
+            "numpy_exact": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.11498400080639887,
+              "recall10": 0.17528165092267656
+            }
+          },
+          "queries": 117
+        },
+        "scifact": {
+          "methods": {
+            "bm25": {
+              "drop": -0.10141004521939313,
+              "drop_ci95": [
+                -0.126402769866404,
+                -0.07761733831474364
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.6386666666666667,
+              "ndcg10": 0.563249818493361,
+              "recall10": 0.6856666666666666
+            },
+            "hybrid_rrf": {
+              "drop": -0.08658053196349985,
+              "drop_ci95": [
+                -0.11244595192431897,
+                -0.061177799465042745
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.5723333333333332,
+              "ndcg10": 0.6761716676943831,
+              "recall10": 0.83
+            },
+            "numpy_exact": {
+              "drop": -0.0799430299522582,
+              "drop_ci95": [
+                -0.10256575587095845,
+                -0.058710864434124814
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.555,
+              "ndcg10": 0.7709039412722835,
+              "recall10": 0.8636666666666667
+            }
+          },
+          "queries": 300
+        },
+        "trec-covid": {
+          "methods": {
+            "bm25": {
+              "drop": 0.0026867384677389692,
+              "drop_ci95": [
+                -0.010560819797857578,
+                0.015423835850162574
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.008,
+              "ndcg10": 0.5890403319821336,
+              "recall10": 0.015544921625826187
+            },
+            "hybrid_rrf": {
+              "drop": -0.0012268901892718864,
+              "drop_ci95": [
+                -0.007662585730518851,
+                0.0050076155770930175
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.004,
+              "ndcg10": 0.7713712361748878,
+              "recall10": 0.019986161514248778
+            },
+            "numpy_exact": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.7953352105845846,
+              "recall10": 0.0212605656626176
+            }
+          },
+          "queries": 50
+        }
+      },
+      "documents": 276515,
+      "raw": {
+        "bytes": 583390,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/S2.jsonl",
+        "sha256": "faa19f6f2f23396d5af5ec462bd690fb31445bd222b42e58a497bb687ecbb603"
+      }
+    },
+    "S3": {
+      "datasets": {
+        "bright-stackoverflow": {
+          "methods": {
+            "bm25": {
+              "drop": -0.018469185783840686,
+              "drop_ci95": [
+                -0.0434241030386308,
+                0.006047676717941038
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.40427350427350434,
+              "ndcg10": 0.14994752065768524,
+              "recall10": 0.176663996771959
+            },
+            "hybrid_rrf": {
+              "drop": -0.02624085536504569,
+              "drop_ci95": [
+                -0.04618081784620071,
+                -0.006956849877305379
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.2871794871794872,
+              "ndcg10": 0.1856566344137759,
+              "recall10": 0.23750799607749676
+            },
+            "numpy_exact": {
+              "drop": -0.006869581455684349,
+              "drop_ci95": [
+                -0.013982481746135901,
+                -0.0015646618812531015
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.17777777777777778,
+              "ndcg10": 0.1081144193507145,
+              "recall10": 0.16246113810216375
+            }
+          },
+          "queries": 117
+        },
+        "cqadupstack": {
+          "methods": {
+            "bm25": {
+              "drop": -0.0013692580088319336,
+              "drop_ci95": [
+                -0.009137828961927727,
+                0.005880511297361978
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0285,
+              "ndcg10": 0.2652920620274434,
+              "recall10": 0.3337619047619047
+            },
+            "hybrid_rrf": {
+              "drop": 7.025038727357768e-05,
+              "drop_ci95": [
+                -0.005712444742880166,
+                0.0061523458071682845
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0475,
+              "ndcg10": 0.35976479263298755,
+              "recall10": 0.4514761904761905
+            },
+            "numpy_exact": {
+              "drop": -0.013975278851728752,
+              "drop_ci95": [
+                -0.022864353957335506,
+                -0.0063265090081229755
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.10800000000000001,
+              "ndcg10": 0.3919285260044759,
+              "recall10": 0.48281547619047616
+            }
+          },
+          "queries": 200
+        },
+        "scifact": {
+          "methods": {
+            "bm25": {
+              "drop": -0.10952834015158862,
+              "drop_ci95": [
+                -0.13679853099397246,
+                -0.0829990640390709
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.641,
+              "ndcg10": 0.5551315235611657,
+              "recall10": 0.6720555555555556
+            },
+            "hybrid_rrf": {
+              "drop": -0.09231607198362052,
+              "drop_ci95": [
+                -0.11833010377757879,
+                -0.06634030638240014
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.5716666666666667,
+              "ndcg10": 0.6704361276742624,
+              "recall10": 0.8338888888888889
+            },
+            "numpy_exact": {
+              "drop": -0.0799430299522582,
+              "drop_ci95": [
+                -0.10256575587095845,
+                -0.058710864434124814
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.5553333333333333,
+              "ndcg10": 0.7709039412722835,
+              "recall10": 0.8636666666666667
+            }
+          },
+          "queries": 300
+        },
+        "trec-covid": {
+          "methods": {
+            "bm25": {
+              "drop": -0.0022950128210771146,
+              "drop_ci95": [
+                -0.04841344579003528,
+                0.04331628059355268
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.04,
+              "ndcg10": 0.5840585806933177,
+              "recall10": 0.0152379665679997
+            },
+            "hybrid_rrf": {
+              "drop": 0.010576866446729949,
+              "drop_ci95": [
+                -0.007395593302533249,
+                0.0305230941185961
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.018000000000000002,
+              "ndcg10": 0.7831749928108898,
+              "recall10": 0.02053325310304413
+            },
+            "numpy_exact": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.7953352105845846,
+              "recall10": 0.0212605656626176
+            }
+          },
+          "queries": 50
+        }
+      },
+      "documents": 733714,
+      "raw": {
+        "bytes": 821110,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/S3.jsonl",
+        "sha256": "3c987df4a5da504f80d57d32b0ce548da73299ce01b5571f9ea583be58916d36"
+      }
+    },
+    "S4": {
+      "datasets": {
+        "bright-stackoverflow": {
+          "methods": {
+            "bm25": {
+              "drop": -0.035430232231508554,
+              "drop_ci95": [
+                -0.06249508285277914,
+                -0.009610119782571501
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.45213675213675225,
+              "ndcg10": 0.13298647421001736,
+              "recall10": 0.1654714855794478
+            },
+            "hybrid_rrf": {
+              "drop": -0.043649125683888554,
+              "drop_ci95": [
+                -0.0656287379094538,
+                -0.022426098858725166
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.3247863247863248,
+              "ndcg10": 0.16824836409493302,
+              "recall10": 0.21619207752810993
+            },
+            "numpy_exact": {
+              "drop": -0.01653223848184197,
+              "drop_ci95": [
+                -0.02939863315521826,
+                -0.00597080245973724
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.23418803418803422,
+              "ndcg10": 0.0984517623245569,
+              "recall10": 0.15654397833885014
+            }
+          },
+          "queries": 117
+        },
+        "codesearchnet": {
+          "methods": {
+            "bm25": {
+              "drop": -0.14605134444530368,
+              "drop_ci95": [
+                -0.19326264892191547,
+                -0.10119424277090479
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.634,
+              "ndcg10": 0.46604485258981954,
+              "recall10": 0.55
+            },
+            "hybrid_rrf": {
+              "drop": 0.007695766374246714,
+              "drop_ci95": [
+                -0.017249277436299768,
+                0.03316352234819868
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.3559999999999999,
+              "ndcg10": 0.8624832958015877,
+              "recall10": 0.93
+            },
+            "numpy_exact": {
+              "drop": -0.0006546487678572876,
+              "drop_ci95": [
+                -0.001963946303571863,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.1165,
+              "ndcg10": 0.918476955390898,
+              "recall10": 0.94
+            }
+          },
+          "queries": 200
+        },
+        "cqadupstack": {
+          "methods": {
+            "bm25": {
+              "drop": -0.003026158029547556,
+              "drop_ci95": [
+                -0.012616861642633042,
+                0.005869882681783292
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.059000000000000004,
+              "ndcg10": 0.2636351620067277,
+              "recall10": 0.3345952380952381
+            },
+            "hybrid_rrf": {
+              "drop": -0.004639167043383826,
+              "drop_ci95": [
+                -0.012306337967238028,
+                0.00285730424304901
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.087,
+              "ndcg10": 0.3550553752023302,
+              "recall10": 0.44430952380952377
+            },
+            "numpy_exact": {
+              "drop": -0.025272206393781298,
+              "drop_ci95": [
+                -0.03706123513931479,
+                -0.014583320636855825
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.17400000000000002,
+              "ndcg10": 0.38063159846242334,
+              "recall10": 0.4740654761904761
+            }
+          },
+          "queries": 200
+        },
+        "scifact": {
+          "methods": {
+            "bm25": {
+              "drop": -0.11535073726817403,
+              "drop_ci95": [
+                -0.1432535861683318,
+                -0.08847793146886869
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.6436666666666666,
+              "ndcg10": 0.5493091264445802,
+              "recall10": 0.6753888888888889
+            },
+            "hybrid_rrf": {
+              "drop": -0.09036661397121111,
+              "drop_ci95": [
+                -0.11686683991655886,
+                -0.06413871756856031
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.5706666666666668,
+              "ndcg10": 0.6723855856866718,
+              "recall10": 0.8328888888888889
+            },
+            "numpy_exact": {
+              "drop": -0.0799430299522582,
+              "drop_ci95": [
+                -0.10256575587095845,
+                -0.058710864434124814
+              ],
+              "drop_label": "drop",
+              "intruder_share": 0.5553333333333333,
+              "ndcg10": 0.7709039412722835,
+              "recall10": 0.8636666666666667
+            }
+          },
+          "queries": 300
+        },
+        "trec-covid": {
+          "methods": {
+            "bm25": {
+              "drop": -0.012247650148916751,
+              "drop_ci95": [
+                -0.06122784107868951,
+                0.0338506245447674
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.04800000000000001,
+              "ndcg10": 0.574105943365478,
+              "recall10": 0.014894889543254358
+            },
+            "hybrid_rrf": {
+              "drop": 0.0026085401585618628,
+              "drop_ci95": [
+                -0.020723782056883393,
+                0.026112879561664335
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.022000000000000002,
+              "ndcg10": 0.7752066665227217,
+              "recall10": 0.020090631436570295
+            },
+            "numpy_exact": {
+              "drop": 0.0,
+              "drop_ci95": [
+                0.0,
+                0.0
+              ],
+              "drop_label": "no clear change",
+              "intruder_share": 0.0,
+              "ndcg10": 0.7953352105845846,
+              "recall10": 0.0212605656626176
+            }
+          },
+          "queries": 50
+        }
+      },
+      "documents": 1000000,
+      "raw": {
+        "bytes": 1101765,
+        "path": "~/dev/inkling-local-scale1m/results/part5_scale1m/gate4_quality/per_query/S4.jsonl",
+        "sha256": "5238df1a902e2fb43aec24f69afcf50e8d7fe4eddeda5d5ca45f78bbb5c7bf89"
+      }
+    }
+  },
+  "thread_environment": {
+    "MKL_NUM_THREADS": "6",
+    "OMP_NUM_THREADS": "6",
+    "OPENBLAS_NUM_THREADS": "6"
+  }
+}

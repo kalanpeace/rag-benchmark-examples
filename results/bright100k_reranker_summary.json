@@ -1,0 +1,140 @@
+{
+  "candidate_depth": 50,
+  "candidate_method": "newembed768d_bm25_rrf",
+  "cohort": {
+    "path": "~/dev/inkling-local-batch1/results/part4_local/hardtrack/bright100k-hardtrack-rrf50-mxbai-v1/cohort.json",
+    "sha256": "0767633c33365779674d4fc66a762894b01aa1f762460dcb69ae325bf66f8121"
+  },
+  "constructor_ms": 10319.820367963985,
+  "dense_candidate_recall50_same_questions": 0.39608694399517613,
+  "eligible_queries": 117,
+  "events": [],
+  "first_inference_process_cold": {
+    "cost_proxy_tokens": 23330,
+    "phase": "first_inference_process_cold",
+    "query_id": "83",
+    "rerank_ms": 2923.875142
+  },
+  "first_stage_all117": {
+    "bm25": {
+      "mrr10": 0.202991452991453,
+      "ndcg10": 0.16841670644152593,
+      "recall10": 0.2036768774285643,
+      "recall5": 0.1423610727254452
+    },
+    "newembed768d": {
+      "mrr10": 0.11588997422330756,
+      "ndcg10": 0.11498400080639887,
+      "recall10": 0.17528165092267656,
+      "recall5": 0.09454054966875479
+    },
+    "newembed768d_bm25_rrf": {
+      "mrr10": 0.2723273639940307,
+      "ndcg10": 0.21189748977882156,
+      "recall10": 0.2564768240206836,
+      "recall5": 0.18459096259366164
+    }
+  },
+  "first_stage_same_questions": {
+    "bm25": {
+      "mrr10": 0.202991452991453,
+      "ndcg10": 0.16841670644152593,
+      "recall10": 0.2036768774285643,
+      "recall5": 0.1423610727254452
+    },
+    "newembed768d": {
+      "mrr10": 0.11588997422330756,
+      "ndcg10": 0.11498400080639887,
+      "recall10": 0.17528165092267656,
+      "recall5": 0.09454054966875479
+    },
+    "newembed768d_bm25_rrf": {
+      "mrr10": 0.2723273639940307,
+      "ndcg10": 0.21189748977882156,
+      "recall10": 0.2564768240206836,
+      "recall5": 0.18459096259366164
+    }
+  },
+  "frozen_mxbai_on_dense50": {
+    "metrics": {
+      "mrr10": 0.16394458368142578,
+      "ndcg10": 0.13748803177937916,
+      "recall10": 0.1990474437842859,
+      "recall5": 0.12842581395212974
+    },
+    "queries": 114
+  },
+  "ineligible_query_ids": [],
+  "model": "mxbai_large",
+  "model_tree_sha256": "e49f1a34739c2f778e1c616f8056a6bbbeb2cd4478f5965f040200fee94cdc90",
+  "mxbai_on_rrf50": {
+    "mrr10": 0.16506919006919007,
+    "ndcg10": 0.1538838035821961,
+    "recall10": 0.2157860183501209,
+    "recall5": 0.14583559839970098
+  },
+  "on_shared_questions": {
+    "bm25_ndcg10": 0.17138240525168713,
+    "mxbai_on_dense50_ndcg10": 0.13748803177937916,
+    "mxbai_on_rrf50_ndcg10": 0.15656121734306455,
+    "newembed768d_ndcg10": 0.1165435757840567,
+    "rrf_top10_ndcg10": 0.2148765297645286
+  },
+  "paid_usd": 0,
+  "paired_ndcg10": {
+    "mxbai_rrf50_minus_mxbai_dense50_shared": {
+      "ci95": [
+        -0.00046245942661568974,
+        0.04020524144802454
+      ],
+      "losses": 10,
+      "mean_delta": 0.0190731855636854,
+      "scope": "Paired percentile bootstrap over the fixed questions; descriptive only, not a significance test.",
+      "ties": 84,
+      "wins": 20
+    },
+    "mxbai_rrf50_minus_rrf_top10": {
+      "ci95": [
+        -0.10721092260688718,
+        -0.008192617392463325
+      ],
+      "losses": 39,
+      "mean_delta": -0.058013686196625475,
+      "scope": "Paired percentile bootstrap over the fixed questions; descriptive only, not a significance test.",
+      "ties": 63,
+      "wins": 15
+    }
+  },
+  "per_query": {
+    "path": "~/dev/inkling-local-batch1/results/part4_local/hardtrack/bright100k-hardtrack-rrf50-mxbai-v1/per-query.jsonl",
+    "sha256": "4c434597b1ad501d7ffeb246f7ed5b9b2713b4ad496e0fe5b78e52f520f20728"
+  },
+  "protocol": {
+    "path": "~/dev/inkling-local-batch1/results/part4_local/hardtrack/bright100k-hardtrack-rrf50-mxbai-v1/protocol.json",
+    "sha256": "31d6ab2b784871fdf38e4e1194d2e3da088e78a5261097acfc51b201ce19db76"
+  },
+  "remote_inference": false,
+  "resources": {
+    "client_peak_rss_bytes": 7680405504,
+    "cuda_device": "NVIDIA GeForce RTX 5060",
+    "cuda_peak_allocated_bytes": 4277470208,
+    "cuda_peak_reserved_bytes": 7407140864,
+    "cuda_total_device_bytes": 8080064512,
+    "note": "PyTorch allocated/reserved tensors differ from total driver VRAM; RSS sampled10ms for this worker",
+    "server_peak_rss_bytes": 0
+  },
+  "rrf_candidate_recall50": 0.42195673572191794,
+  "rrf_top10_reproduced_for_questions": 117,
+  "run_id": "bright100k-hardtrack-rrf50-mxbai-v1",
+  "shared_questions_with_frozen_mxbai": 114,
+  "source_queries": 117,
+  "source_run": "bright100k-hardtrack-v1",
+  "source_unchanged": true,
+  "status": "completed",
+  "total_seconds": 752.6943481119815,
+  "warm_rerank_ms": {
+    "p50": 5177.815205,
+    "p95": 9531.718440399998,
+    "p99": 16965.98500128001
+  }
+}
