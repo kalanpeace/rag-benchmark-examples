@@ -31,7 +31,7 @@ Examples 02 and 04 run locally. 03 writes a tiny namespace to turbopuffer (needs
 
 ## Setup
 - Model held fixed: Inkling 2 Mini (local, llama.cpp, RTX 5060). Embeddings: EmbeddingGemma, 768-d.
-- Datasets: SciFact, BRIGHT, NQ, CodeSearchNet + others, mixed up to 1,000,000 docs.
+- Datasets: SciFact, BRIGHT (Stack Overflow), TREC-COVID, CQADupStack, CodeSearchNet, mixed up to 1,000,000 docs.
 - Significance: paired bootstrap. Total cloud spend for the whole study: about $4.
 
 ## Limits
